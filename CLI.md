@@ -13,7 +13,7 @@ If these are empty they will default to `localhost` and `8080` respectively.
 
 ---
 
-## `php pillar export`
+## `php pillar export` or `php pillar export --library`
 _This command will take your library and copy the templates only to your desired destination. Keeping directory structure_
 
 Define an **absolute** destination path in your `.env` file using the following parameters:
